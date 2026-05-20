@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="./cit_logo.png">
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
@@ -34,12 +35,45 @@
                     CIT Project Showcase.
                 </p>
                 <p class="text-sm text-gray-600 mt-2 mb-2 ml-2 max-w-4xl leading-relaxed">
-                    Each spring, sophomores and juniors collaborate in teams of 5–8 on projects from outside
+                    Each spring, sophomores and juniors collaborate in teams of 5-8 on projects from outside
                     organizations, with juniors as project leads and sophomores as project managers, while all members
                     contribute significantly. Using Scrum methodologies, teams work over three months to create
                     websites, apps, or hardware. This is a showcase of the projects that the students have worked on.
                 </p>
-                <div class="text-md flex italic text-gray-700 gap-2 ml-2">
+                <p class="text-sm text-gray-600 mt-2 mb-2 ml-2 max-w-4xl leading-relaxed">
+                    Found any issues with applications? Below are options to report them:
+                </p>
+                <p class="text-sm text-gray-600 mt-2 mb-2 ml-2 max-w-4xl leading-relaxed italic">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeorFzH07Tqm72mgMPj7RQsfsPjILlfXzaHJsxSP9zmkcowpw/viewform?usp=dialog"
+                        class="text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm flex items-center gap-1">
+                        Google Forms
+                        <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://bugs.drhscit.org/"
+                        class="text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm flex items-center gap-1">
+                        Bugzilla
+                        <i data-lucide="external-link" class="w-4 h-4"></i>
+                    </a>
+                </p>
+                <div class="text-sm flex text-gray-700 ml-2 mt-5">
+                    <p>Check current maintenance/testing plans</p>
+                    <a href="https://docs.google.com/spreadsheets/d/1tbLel5vCDfI9WtTmh2BJvZJh4oMUGqVgNA8Eq1nOFOI/edit?gid=0#gid=0"
+                    class="italic ml-1 inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        here
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="text-sm flex text-gray-700 ml-2 mt-1">
+                    <p>Want your application deployed on the server? Here is a link to the </p>
+                    <a href="https://docs.google.com/document/d/1jiXZjZ38KYtkzq72iW8aXWzrE2ERJxSThtnDLs6iIQQ/edit?usp=sharing"
+                    class="italic ml-1 inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        Standard Operating Procedure Document
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <div class="text-md flex italic text-gray-700 gap-2 ml-2 mt-5">
                     <a href="https://teachers.henrico.k12.va.us/deeprun/cit/"
                         class="hover:text-blue-600 flex items-center gap-1">
                         <i data-lucide="square-arrow-out-up-left" class="w-3 h-3"></i>
@@ -63,6 +97,7 @@
     <!-- Project Cards Section -->
     <div id="projects" class="w-full max-w-[1500px] mx-auto px-6 py-10">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
             <!-- Project Card 1 - CSHS -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
@@ -120,7 +155,7 @@
                     </h4>
                     <p class="text-gray-600 mb-3 leading-relaxed text-sm">
                         A school-based blogging platform featuring student essays, reflections, and literary
-                        commentary—designed to foster writing skills and creative expression.
+                        commentary, designed to foster writing skills and creative expression.
                     </p>
                     <a href="https://drhscit.org/dren"
                         class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
@@ -130,7 +165,7 @@
                 </div>
             </div>
 
-            <!-- Project Card 3 - CIT Message Board -->
+            <!-- Project Card 3 - DRHS Athletics Fitness Tracking -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
@@ -143,18 +178,17 @@
                             </div>
                         </div>
                         <div class="bg-white rounded aspect-video overflow-hidden">
-                            <img src="./project_showcases/messageboard.png" alt="CIT Message Board Preview"
+                            <img src="./project_showcases/athletics.png" alt="DRHS Athletics Fitness Tracking Preview"
                                 class="w-full h-full object-cover" />
                         </div>
                     </div>
                 </div>
                 <div class="p-4">
-                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">CIT Message Board</h4>
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">DRHS Athletics Fitness Tracking</h4>
                     <p class="text-gray-600 mb-3 leading-relaxed text-sm">
-                        A collaborative announcement board where users upload custom slides (Google Slides → PNG), with
-                        live-view and admin features.
+                        A fitness tracking platform designed for student athletes to log workouts, monitor progress, and support athletic training goals.
                     </p>
-                    <a href="https://drhscit.org/drmb"
+                    <a href="https://drhscit.org/fitness"
                         class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
                         View Project
                         <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
@@ -162,7 +196,7 @@
                 </div>
             </div>
 
-            <!-- Project Card 4 - Soccer Stats -->
+            <!-- Project Card 4 - OneLunch App -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
@@ -175,17 +209,17 @@
                             </div>
                         </div>
                         <div class="bg-white rounded aspect-video overflow-hidden">
-                            <img src="./project_showcases/soccerstats.png" alt="Soccer Stats Preview"
+                            <img src="./project_showcases/onelunch.png" alt="OneLunch App Preview"
                                 class="w-full h-full object-cover" />
                         </div>
                     </div>
                 </div>
                 <div class="p-4">
-                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Soccer Stats</h4>
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">OneLunch App</h4>
                     <p class="text-gray-600 mb-3 leading-relaxed text-sm">
-                        A secure portal for tracking Deep Run girls' soccer team stats—restricted to authorized users.
+                        A lunch management application that streamlines ordering, attendance, and scheduling for students during lunch periods and school events.
                     </p>
-                    <a href="https://drhscit.org/drss"
+                    <a href="https://drhscit.org/onelunch"
                         class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
                         View Project
                         <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
@@ -193,39 +227,7 @@
                 </div>
             </div>
 
-            <!-- Project Card 5 - Deep Run Writing Center -->
-            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
-                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
-                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
-                        <div class="flex items-center space-x-2 mb-3">
-                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
-                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
-                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
-                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
-                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded aspect-video overflow-hidden">
-                            <img src="./project_showcases/writingcenter.png" alt="Deep Run Writing Center Preview"
-                                class="w-full h-full object-cover" />
-                        </div>
-                    </div>
-                </div>
-                <div class="p-4">
-                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">Deep Run Writing Center</h4>
-                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
-                        A student-supportive peer writing center offering feedback sessions on writing during school
-                        lunch hours in Room 212.
-                    </p>
-                    <a href="https://drhscit.org/drwc"
-                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
-                        View Project
-                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Project Card 6 - GRIT Conference -->
+            <!-- Project Card 5 - GRIT Conference -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
@@ -257,7 +259,319 @@
                 </div>
             </div>
 
-            <!-- Project Card 7 - Automaton -->
+            <!-- Project Card 6 - CIT Message Board -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/messageboard.png" alt="CIT Message Board Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">CIT Message Board</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A collaborative announcement board where users upload custom slides (Google Slides → PNG), with
+                        live-view and admin features.
+                    </p>
+                    <a href="https://drhscit.org/drmb"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 7 - Deep Run Writing Center -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/writingcenter.png" alt="Deep Run Writing Center Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">Deep Run Writing Center</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A student-supportive peer writing center offering feedback sessions on writing during school
+                        lunch hours in Room 212.
+                    </p>
+                    <a href="https://drhscit.org/drwc"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 8 - Vocab App -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/vocab.png" alt="Vocab App Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Vocab App</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A practice application created specifically for Ms Musk's 9th grade vocabulary quizzes.
+                    </p>
+                    <a href="https://drhscit.org/vocab"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-8 00 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 9 - Blue Cheese Inventory -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/inventory1086.png" alt="Blue Cheese Inventory Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Blue Cheese Inventory</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        An inventory management website for 1086 Blue Cheese team used to organize and track technology equipment, supplies, and other resources within the department.
+                    </p>
+                    <a href="https://drhscit.org/inv1086"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 10 - Blue Cheese Attendance -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/attendance1086.png" alt="Blue Cheese Attendance Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Blue Cheese Attendance</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A digital attendance management system that helps the 1086 Blue Cheese team to efficiently record and monitor attendance.
+                    </p>
+                    <a href="https://drhscit.org/att1086"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 11 - CIT Internship Management -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/internship.png" alt="CIT Internship Management Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">CIT Internship Management</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A platform that connects students with internship opportunities while helping manage applications, placements, and communication with mentors.
+                    </p>
+                    <a href="https://drhscit.org/internships/intr"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 12 - CIT Signups -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/signups.png" alt="CIT Signups Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">CIT Signups</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A centralized platform where students can register for CIT activities, competitions, and events throughout the school year.
+                    </p>
+                    <a href="https://drhscit.org/drsu"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 13 - Club Attendance -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/attendance.png" alt="Club Attendance Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Club Attendance</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        An attendance tracking system built for school clubs and extracurricular activities to record member participation and meeting attendance.
+                    </p>
+                    <a href="https://drhscit.org/attendance"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 14 - Camera Checkout -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/cameracheckout.png" alt="Camera Checkout Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Camera Checkout</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A system that allows students and staff to reserve and borrow cameras and media equipment for school projects, photography, and video production.
+                    </p>
+                    <a href="https://drhscit.org/drch"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 15 - Deep Run Drive 45 -->
+            <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
+                <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
+                    <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <div class="w-3 h-3 bg-red-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                            <div class="w-3 h-3 bg-green-500 rounded-full"></div>
+                            <div class="flex-1 bg-slate-700 rounded px-3 py-1 ml-4">
+                                <div class="w-24 h-2 bg-slate-600 rounded"></div>
+                            </div>
+                        </div>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/drive45.png" alt="Deep Run Drive 45 Preview"
+                                class="w-full h-full object-cover" />
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-2">Deep Run Drive 45</h4>
+                    <p class="text-gray-600 mb-3 leading-relaxed text-sm">
+                        A convenient application to log your 45 hours of learner's permit driving.
+                    </p>
+                    <a href="https://drhscit.org/dr45"
+                        class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
+                        View Project
+                        <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project Card 16 - Automaton -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
@@ -278,7 +592,7 @@
                 <div class="p-4">
                     <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">Automaton</h4>
                     <p class="text-gray-600 mb-3 leading-relaxed text-sm">
-                        A packaging game
+                        Build machines, automate box selling, get kredits and become the packaging master.
                     </p>
                     <a href="https://drhscit.org/automaton/"
                         class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
@@ -288,7 +602,7 @@
                 </div>
             </div>
 
-            <!-- Project Card 8 - Computer Club -->
+            <!-- Project Card 17 - No Hesi -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
@@ -300,17 +614,18 @@
                                 <div class="w-24 h-2 bg-slate-600 rounded"></div>
                             </div>
                         </div>
-                        <div class="bg-white rounded aspect-video overflow-hidden flex items-center justify-center">
-                            <p class="text-gray-500 font-medium text-lg">Under Maintenance</p>
+                        <div class="bg-white rounded aspect-video overflow-hidden">
+                            <img src="./project_showcases/nohesi.png" alt="No Hesi Preview"
+                                class="w-full h-full object-cover" />
                         </div>
                     </div>
                 </div>
                 <div class="p-4">
-                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">Computer Club</h4>
+                    <h4 class="font-geist font-semibold text-lg text-gray-900 mb-3">No Hesi</h4>
                     <p class="text-gray-600 mb-3 leading-relaxed text-sm">
-                        A student organization focused on programming, technology, and exploration.
+                        Speed drive around obstacles in different maps and try to beat the leaderboard scores.
                     </p>
-                    <a href="https://drhscit.org/drcc/"
+                    <a href="https://drhscit.org/nohesi/"
                         class="inline-flex items-center text-blue-600 hover:text-blue-800 font-medium transition-colors text-sm">
                         View Project
                         <i data-lucide="external-link" class="ml-1 w-4 h-4"></i>
@@ -318,7 +633,7 @@
                 </div>
             </div>
 
-            <!-- Project Card 9 - Carnation Sales -->
+            <!-- Project Card 18 - Carnation Sales -->
             <div class="bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow">
                 <div class="bg-gradient-to-br from-slate-100 to-slate-200 p-4">
                     <div class="bg-slate-800 rounded-lg p-3 shadow-xl">
